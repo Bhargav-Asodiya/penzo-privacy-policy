@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Penzo</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #1e293b;
+            background-color: #f8fafc;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 40px;
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+        }
+        h1 {
+            font-size: 2.2rem;
+            color: #0f172a;
+            margin-top: 0;
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+        .last-updated {
+            color: #64748b;
+            font-weight: 500;
+            margin-bottom: 32px;
+            font-size: 0.95rem;
+        }
+        h2 {
+            font-size: 1.4rem;
+            color: #0f172a;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #f1f5f9;
+            padding-bottom: 8px;
+            font-weight: 700;
+        }
+        h3 {
+            font-size: 1.1rem;
+            color: #1e293b;
+            margin-top: 20px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        p {
+            margin-top: 0;
+            margin-bottom: 16px;
+            color: #334155;
+        }
+        ul {
+            margin-top: 0;
+            margin-bottom: 16px;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+            color: #334155;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background: #e2e8f0;
+            margin: 32px 0;
+        }
+        a {
+            color: #6366f1;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <div class="last-updated">Last Updated: June 20, 2026</div>
+        
+        <p>Ackerman Labs ("we", "our", or "us") operates the <strong>Penzo</strong> mobile application (the "App"). We are committed to protecting your privacy. This Privacy Policy describes how your information is collected, used, and safeguarded when you use our App.</p>
+        
+        <hr>
+        
+        <h2>1. Overview of Data Ownership & Storage (Local-First)</h2>
+        <p>Penzo is designed as a <strong>local-first application</strong>.</p>
+        <ul>
+            <li><strong>Your financial data stays on your device</strong>: All transaction logs, categories, budgets, income logs, bill reminders, and recurring expenses are stored locally on your device using Hive local storage and device-level preferences.</li>
+            <li><strong>No Cloud database sync</strong>: We do not run or maintain external databases containing your transactions. We cannot see, modify, sell, or access your budgets or expenses.</li>
+            <li><strong>Local Backups</strong>: You may generate JSON or CSV backups manually in the App settings. These backups are stored in your device storage or shared to destinations of your choosing. We have no access to them.</li>
+        </ul>
+        
+        <h2>2. Information We Collect</h2>
+        <p>While your financial records remain strictly local, the App integrates certain third-party services for identity, crash monitoring, and app performance analysis.</p>
+        
+        <h3>A. Authentication Data (Optional)</h3>
+        <p>If you choose to sign in using <strong>Google Sign-In</strong>:</p>
+        <ul>
+            <li>We use your Google account info solely to authenticate your identity in the app context.</li>
+            <li>We receive basic profile information (such as your name, email address, and profile photo URL) via Firebase Authentication.</li>
+            <li>Tying your profile allows visual customization (showing your profile picture in Settings), but your financial records are <strong>not</strong> linked to or stored on Google Cloud or our servers.</li>
+        </ul>
+        
+        <h3>B. Analytical and Technical Data</h3>
+        <p>To help us understand app performance and fix bugs, the App uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>:</p>
+        <ul>
+            <li><strong>Crash Logs</strong>: If the App crashes, Firebase Crashlytics collects technical diagnostics (e.g., device model, OS version, stack traces, and runtime info). This is anonymous and contains no transactional details.</li>
+            <li><strong>Usage Statistics</strong>: Firebase Analytics tracks general usage metrics (e.g., screen views, features opened, and session duration) to help us improve the app experience.</li>
+        </ul>
+        
+        <h2>3. Data Safety & Security</h2>
+        <p>We take the security of your data seriously:</p>
+        <ul>
+            <li><strong>Local Auth / Biometrics</strong>: The App offers an optional PIN code and Biometrics lock (Face ID / Fingerprint) to restrict unauthorized access to the App on your physical device. Biometric data is processed locally by your operating system; the App does not collect or store your actual face prints or fingerprints.</li>
+            <li><strong>Storage Security</strong>: Data is kept secure in local system directories designated by Android and iOS.</li>
+        </ul>
+        
+        <h2>4. Children's Privacy</h2>
+        <p>Our App is not intended for children. We do not knowingly collect personal information from children under the age required by applicable laws. If you believe we have accidentally collected such information, please contact us immediately.</p>
+        
+        <h2>5. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top. You are advised to review this page periodically for any changes.</p>
+        
+        <h2>6. Data Deletion</h2>
+        <p>Because Penzo stores financial information locally on your device, you can delete all app data at any time by uninstalling the app or using the "Clear all data" option provided within the app settings.</p>
+        
+        <h2>7. Permissions Used</h2>
+        <ul>
+            <li>Notifications – for bill reminders and recurring expense alerts.</li>
+            <li>Storage Access – for importing and exporting backups.</li>
+            <li>Biometric Authentication – to secure access to the app.</li>
+        </ul>
+
+        <h2>8. Contact Us</h2>
+        <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+        <ul>
+            <li>Email: <a href="mailto:penzo.ackerman@gmail.com">penzo.ackerman@gmail.com</a></li>
+        </ul>
+    </div>
+</body>
+</html>
